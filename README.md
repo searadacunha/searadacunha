@@ -1,11 +1,15 @@
+# Benjamin Da Cunha
 
+Independent on-chain investigator. Former pro boxer.
 
-[WHY SOLANA MEMECOINS ARE OVER](https://github.com/searadacunha/WHY-SOLANA-MEMECOINS-ARE-OVER) traces coordinated-launch funding and tests it against null models. The pipeline covers 476,847 swaps and 90,979 addresses, and a live detector raised 1,657 alerts. Recurring launch groups are measurable on chain. CI: 215 passed, 6 skipped, 43 README figures checked, mypy --strict, ruff.
+### 1. [WHY SOLANA MEMECOINS ARE OVER](https://github.com/searadacunha/WHY-SOLANA-MEMECOINS-ARE-OVER) · Solana on-chain investigations
 
-### 2. Polymarket
+**I started with €400 and withdrew $237,137.87 between October and December 2024.**
 
-[POLYMARKET: HOME OF THE INSIDERS](https://github.com/searadacunha/POLYMARKET-HOME-OF-THE-INSIDERS) reconstructs funding and flow with point-in-time replays, archived evidence, and frozen out-of-sample tests. Iran, February 2026: 38 trading proxies, 36 created 22–25 February, paid a common recipient that swept 1,984,038.17 USDC on Polygon. Those are documented payment paths. CI: 467 tests across 17 suites, plus 335 tests for phi-forensics. Ledger benchmark: 47,503 of 47,504 pairs within 1 cent.
+I identified recurring patterns of coordinated memecoin accumulation on Solana and used those publicly visible signals to trade while the opportunity lasted. When the pattern changed, I traced the wallets, funding routes and transactions to investigate the mechanics behind it.
 
-### What was not established
+### 2. [POLYMARKET: HOME OF THE INSIDERS](https://github.com/searadacunha/POLYMARKET-HOME-OF-THE-INSIDERS) · Prediction markets and cross-chain forensics
 
-On Solana, who controls the launch groups is not established, and no exploitable edge was established. Dark MAGA, versus 211 peers: the smallest rank p is 0.156, and no measure passed Holm; a blind audit was not performed. On Polymarket the frozen verdict is NO_EDGE_VALIDATED. No insider was identified. Common ownership and non-public information were not established.
+**A paradise for insiders? Follow the money, and the connections start to emerge.**
+
+A broad investigation into prediction markets, from geopolitical events to the Ballon d'Or. By tracing deposits, bets and withdrawals across blockchains, I uncover verifiable financial relationships between accounts that initially appear independent.
