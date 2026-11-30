@@ -1,10 +1,4 @@
-# Benjamin Da Cunha
 
-Independent blockchain investigator. On-chain intelligence, crypto forensics, financial-flow reconstruction. Python, archived evidence, automated tests.
-
-Cascais, Portugal · U.S. permanent resident, no sponsorship · Open to remote, Miami, NYC, SF.
-
-### 1. Solana
 
 [WHY SOLANA MEMECOINS ARE OVER](https://github.com/searadacunha/WHY-SOLANA-MEMECOINS-ARE-OVER) traces coordinated-launch funding and tests it against null models. The pipeline covers 476,847 swaps and 90,979 addresses, and a live detector raised 1,657 alerts. Recurring launch groups are measurable on chain. CI: 215 passed, 6 skipped, 43 README figures checked, mypy --strict, ruff.
 
