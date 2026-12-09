@@ -1,12 +1,12 @@
 # Benjamin Da Cunha
 
-### 1. [WHY SOLANA MEMECOINS ARE OVER](https://github.com/searadacunha/WHY-SOLANA-MEMECOINS-ARE-OVER) · Solana on-chain investigations
+### [WHY SOLANA MEMECOINS ARE OVER](https://github.com/searadacunha/WHY-SOLANA-MEMECOINS-ARE-OVER) · Solana on-chain investigations
 
 **I started with €400 and withdrew $237,137.87 between October and December 2024.**
 
 I identified recurring patterns of coordinated memecoin accumulation on Solana and used those publicly visible signals to trade while the opportunity lasted. When the pattern changed, I traced the wallets, funding routes and transactions to investigate the mechanics behind it.
 
-### 2. [POLYMARKET: HOME OF THE INSIDERS](https://github.com/searadacunha/POLYMARKET-HOME-OF-THE-INSIDERS) · Prediction markets and cross-chain forensics
+### [POLYMARKET: HOME OF THE INSIDERS](https://github.com/searadacunha/POLYMARKET-HOME-OF-THE-INSIDERS) · Prediction markets and cross-chain forensics
 
 **A paradise for insiders? Follow the money, and the connections start to emerge.**
 
