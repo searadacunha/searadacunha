@@ -1,7 +1,5 @@
 # Benjamin Da Cunha
 
-Independent on-chain investigator. Pro boxer.
-
 ### 1. [WHY SOLANA MEMECOINS ARE OVER](https://github.com/searadacunha/WHY-SOLANA-MEMECOINS-ARE-OVER) · Solana on-chain investigations
 
 **I started with €400 and withdrew $237,137.87 between October and December 2024.**
